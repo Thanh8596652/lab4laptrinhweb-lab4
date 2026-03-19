@@ -7,9 +7,9 @@
 -- Server version: 9.1.0
 -- PHP Version: 8.3.14
 
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-START TRANSACTION;
-SET time_zone = "+00:00";
+--SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+--START TRANSACTION;
+--SET time_zone = "+00:00";
 
 
 /*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
@@ -27,7 +27,7 @@ SET time_zone = "+00:00";
 -- Table structure for table `users`
 --
 
-DROP TABLE IF EXISTS `users`;
+DROP TABLE IF EXISTS users;
 CREATE TABLE IF NOT EXISTS `users` (
   `user_id` int NOT NULL AUTO_INCREMENT,
   `user_name` varchar(25) NOT NULL,
@@ -63,6 +63,9 @@ INSERT INTO `users` (`user_id`, `user_name`, `user_email`, `user_pass`, `updated
 (18, 'tienti', 'tienti@gmail.com', '123', '2026-03-18 22:41:54', '2026-03-18 22:41:54'),
 (19, 'huy', 'huy@yahoo.com', '123', '2026-03-18 22:41:54', '2026-03-18 22:41:54');
 COMMIT;
+
+-- Write like that for example
+SELECT * FROM `users`
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
